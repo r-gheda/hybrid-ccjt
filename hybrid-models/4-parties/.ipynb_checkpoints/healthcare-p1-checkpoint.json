@@ -1,0 +1,1 @@
+{"C": {"parents": [], "cpd": [0.72057143, 0.23371429, 0.04571429], "state names": [["none", "mild", "severe"]]}, "H": {"parents": ["C"], "cpd": [0.78707375, 0.21292625, 0.70660147, 0.29339853, 0.725, 0.275], "state names": [["none", "any"], ["none", "mild", "severe"]]}, "D": {"parents": [], "gparents": [], "coeff": [1.05835296], "sd": 2.22619083}}

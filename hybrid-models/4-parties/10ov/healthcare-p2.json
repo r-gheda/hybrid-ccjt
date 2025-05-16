@@ -1,0 +1,1 @@
+{"H": {"parents": [], "cpd": [0.766, 0.234], "state names": [["none", "any"]]}, "T": {"parents": ["H"], "dparents": ["H"], "gparents": [], "dlevels": [["none", "any"]], "coeff": [[389.41068254], [2521.02485389]], "sd": [117.07391714, 1488.19896099]}}

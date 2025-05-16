@@ -1,0 +1,2205 @@
+{
+    "type": "list",
+    "attributes": {
+        "names": {
+            "type": "character",
+            "attributes": {},
+            "value": [
+                "Treatment",
+                "Anthoc",
+                "Potass",
+                "NDVI08",
+                "SPAD06",
+                "Brix",
+                "pH",
+                "SPAD08",
+                "GrapeW"
+            ]
+        },
+        "class": {
+            "type": "character",
+            "attributes": {},
+            "value": [
+                "bn.fit",
+                "bn.fit.cgnet"
+            ]
+        }
+    },
+    "value": [
+        {
+            "type": "list",
+            "attributes": {
+                "names": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "node",
+                        "parents",
+                        "children",
+                        "prob"
+                    ]
+                },
+                "class": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "bn.fit.dnode"
+                    ]
+                }
+            },
+            "value": [
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "Treatment"
+                    ]
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": []
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "Anthoc",
+                        "Potass",
+                        "NDVI08",
+                        "SPAD06",
+                        "Brix",
+                        "GrapeW"
+                    ]
+                },
+                {
+                    "type": "double",
+                    "attributes": {
+                        "dim": {
+                            "type": "integer",
+                            "attributes": {},
+                            "value": [
+                                16
+                            ]
+                        },
+                        "class": {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "table"
+                            ]
+                        },
+                        "dimnames": {
+                            "type": "list",
+                            "attributes": {},
+                            "value": [
+                                {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "T1a",
+                                        "T1b",
+                                        "T2a",
+                                        "T2b",
+                                        "T3a",
+                                        "T3b",
+                                        "T4a",
+                                        "T4b",
+                                        "T5a",
+                                        "T5b",
+                                        "T6a",
+                                        "T6b",
+                                        "T7a",
+                                        "T7b",
+                                        "T8a",
+                                        "T8b"
+                                    ]
+                                }
+                            ]
+                        }
+                    },
+                    "value": [
+                        0.05924,
+                        0.06706667,
+                        0.05709333,
+                        0.06308,
+                        0.05904,
+                        0.06634667,
+                        0.06114667,
+                        0.06756,
+                        0.05952,
+                        0.06544,
+                        0.06069333,
+                        0.06750667,
+                        0.06034667,
+                        0.06377333,
+                        0.05992,
+                        0.06222667
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "list",
+            "attributes": {
+                "names": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "node",
+                        "parents",
+                        "children",
+                        "dparents",
+                        "gparents",
+                        "dlevels",
+                        "coefficients",
+                        "sd",
+                        "configs",
+                        "residuals",
+                        "fitted.values"
+                    ]
+                },
+                "class": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "bn.fit.cgnode"
+                    ]
+                }
+            },
+            "value": [
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "Anthoc"
+                    ]
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "Treatment",
+                        "NDVI08",
+                        "SPAD06",
+                        "SPAD08"
+                    ]
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "Potass",
+                        "Brix",
+                        "pH",
+                        "GrapeW"
+                    ]
+                },
+                {
+                    "type": "integer",
+                    "attributes": {},
+                    "value": [
+                        1
+                    ]
+                },
+                {
+                    "type": "integer",
+                    "attributes": {},
+                    "value": [
+                        2,
+                        3,
+                        4
+                    ]
+                },
+                {
+                    "type": "list",
+                    "attributes": {
+                        "names": {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "Treatment"
+                            ]
+                        }
+                    },
+                    "value": [
+                        {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "T1a",
+                                "T1b",
+                                "T2a",
+                                "T2b",
+                                "T3a",
+                                "T3b",
+                                "T4a",
+                                "T4b",
+                                "T5a",
+                                "T5b",
+                                "T6a",
+                                "T6b",
+                                "T7a",
+                                "T7b",
+                                "T8a",
+                                "T8b"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "double",
+                    "attributes": {
+                        "dim": {
+                            "type": "integer",
+                            "attributes": {},
+                            "value": [
+                                4,
+                                16
+                            ]
+                        },
+                        "dimnames": {
+                            "type": "list",
+                            "attributes": {},
+                            "value": [
+                                {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "(Intercept)",
+                                        "NDVI08",
+                                        "SPAD06",
+                                        "SPAD08"
+                                    ]
+                                },
+                                {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "0",
+                                        "1",
+                                        "2",
+                                        "3",
+                                        "4",
+                                        "5",
+                                        "6",
+                                        "7",
+                                        "8",
+                                        "9",
+                                        "10",
+                                        "11",
+                                        "12",
+                                        "13",
+                                        "14",
+                                        "15"
+                                    ]
+                                }
+                            ]
+                        }
+                    },
+                    "value": [
+                        0.01413054,
+                        -0.69940463,
+                        -0.51887171,
+                        -0.39205518,
+                        0.01439622,
+                        -0.71440901,
+                        -0.50653675,
+                        -0.37649964,
+                        0.06699645,
+                        -0.67142352,
+                        -0.66797611,
+                        -0.41098097,
+                        0.06729192,
+                        -0.77749402,
+                        -0.58095517,
+                        -0.3203423,
+                        0.01081247,
+                        -0.74950041,
+                        -0.69885101,
+                        -0.3191094,
+                        0.006128,
+                        -0.73406363,
+                        -0.57348144,
+                        -0.35771494,
+                        0.07711374,
+                        -0.69909727,
+                        -0.68971774,
+                        -0.3271566,
+                        0.05845157,
+                        -0.63779682,
+                        -0.65465644,
+                        -0.43067599,
+                        -0.04800339,
+                        -0.71871517,
+                        -0.75086243,
+                        -0.34035754,
+                        -0.06122597,
+                        -0.76717336,
+                        -0.62615899,
+                        -0.33049615,
+                        0.01457865,
+                        -0.7623563,
+                        -0.61790076,
+                        -0.30426875,
+                        0.01435829,
+                        -0.67606809,
+                        -0.84696406,
+                        -0.33907132,
+                        -0.04031645,
+                        -0.69539347,
+                        -0.58743157,
+                        -0.43597026,
+                        -0.04511694,
+                        -0.71111097,
+                        -0.68191046,
+                        -0.34269248,
+                        0.01645348,
+                        -0.74988586,
+                        -0.64977202,
+                        -0.4071032,
+                        0.01831831,
+                        -0.72920199,
+                        -0.56659608,
+                        -0.41432794
+                    ]
+                },
+                {
+                    "type": "double",
+                    "attributes": {
+                        "names": {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "0",
+                                "1",
+                                "2",
+                                "3",
+                                "4",
+                                "5",
+                                "6",
+                                "7",
+                                "8",
+                                "9",
+                                "10",
+                                "11",
+                                "12",
+                                "13",
+                                "14",
+                                "15"
+                            ]
+                        }
+                    },
+                    "value": [
+                        0.33532215,
+                        0.33525271,
+                        0.34236227,
+                        0.33801942,
+                        0.32986306,
+                        0.33220034,
+                        0.33372357,
+                        0.33983166,
+                        0.34020161,
+                        0.34239328,
+                        0.3380729,
+                        0.32933264,
+                        0.33438968,
+                        0.33202209,
+                        0.32990561,
+                        0.32986841
+                    ]
+                },
+                {
+                    "type": "integer",
+                    "attributes": {
+                        "class": {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "factor"
+                            ]
+                        },
+                        "levels": {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "0",
+                                "1",
+                                "2",
+                                "3",
+                                "4",
+                                "5",
+                                "6",
+                                "7",
+                                "8",
+                                "9",
+                                "10",
+                                "11",
+                                "12",
+                                "13",
+                                "14",
+                                "15"
+                            ]
+                        }
+                    },
+                    "value": [
+                        "NA"
+                    ]
+                },
+                {
+                    "type": "double",
+                    "attributes": {},
+                    "value": [
+                        "NA"
+                    ]
+                },
+                {
+                    "type": "double",
+                    "attributes": {},
+                    "value": [
+                        "NA"
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "list",
+            "attributes": {
+                "names": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "node",
+                        "parents",
+                        "children",
+                        "dparents",
+                        "gparents",
+                        "dlevels",
+                        "coefficients",
+                        "sd",
+                        "configs",
+                        "residuals",
+                        "fitted.values"
+                    ]
+                },
+                "class": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "bn.fit.cgnode"
+                    ]
+                }
+            },
+            "value": [
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "Potass"
+                    ]
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "Treatment",
+                        "Anthoc",
+                        "SPAD06"
+                    ]
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "pH",
+                        "GrapeW"
+                    ]
+                },
+                {
+                    "type": "integer",
+                    "attributes": {},
+                    "value": [
+                        1
+                    ]
+                },
+                {
+                    "type": "integer",
+                    "attributes": {},
+                    "value": [
+                        2,
+                        3
+                    ]
+                },
+                {
+                    "type": "list",
+                    "attributes": {
+                        "names": {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "Treatment"
+                            ]
+                        }
+                    },
+                    "value": [
+                        {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "T1a",
+                                "T1b",
+                                "T2a",
+                                "T2b",
+                                "T3a",
+                                "T3b",
+                                "T4a",
+                                "T4b",
+                                "T5a",
+                                "T5b",
+                                "T6a",
+                                "T6b",
+                                "T7a",
+                                "T7b",
+                                "T8a",
+                                "T8b"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "double",
+                    "attributes": {
+                        "dim": {
+                            "type": "integer",
+                            "attributes": {},
+                            "value": [
+                                3,
+                                16
+                            ]
+                        },
+                        "dimnames": {
+                            "type": "list",
+                            "attributes": {},
+                            "value": [
+                                {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "(Intercept)",
+                                        "Anthoc",
+                                        "SPAD06"
+                                    ]
+                                },
+                                {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "0",
+                                        "1",
+                                        "2",
+                                        "3",
+                                        "4",
+                                        "5",
+                                        "6",
+                                        "7",
+                                        "8",
+                                        "9",
+                                        "10",
+                                        "11",
+                                        "12",
+                                        "13",
+                                        "14",
+                                        "15"
+                                    ]
+                                }
+                            ]
+                        }
+                    },
+                    "value": [
+                        -0.00119943,
+                        0.0698825,
+                        0.34412215,
+                        -0.01182043,
+                        0.07272888,
+                        0.39150891,
+                        0.01319398,
+                        0.07672186,
+                        0.37271123,
+                        0.01378863,
+                        0.07984054,
+                        0.38860528,
+                        -0.0061699,
+                        0.08784421,
+                        0.29435754,
+                        -0.00911788,
+                        0.0607283,
+                        0.4054431,
+                        0.01485239,
+                        0.08797904,
+                        0.38035164,
+                        0.01223817,
+                        0.07193175,
+                        0.33860528,
+                        -0.02757596,
+                        0.07100485,
+                        0.3054669,
+                        -0.02867543,
+                        0.08054088,
+                        0.33318779,
+                        -0.00046222,
+                        0.08264237,
+                        0.40915953,
+                        0.00003503,
+                        0.06620069,
+                        0.28636671,
+                        -0.02571296,
+                        0.06889009,
+                        0.38413816,
+                        -0.02639447,
+                        0.07842851,
+                        0.34300463,
+                        0.00048306,
+                        0.07342393,
+                        0.31247532,
+                        0.00163383,
+                        0.07950819,
+                        0.37467429
+                    ]
+                },
+                {
+                    "type": "double",
+                    "attributes": {
+                        "names": {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "0",
+                                "1",
+                                "2",
+                                "3",
+                                "4",
+                                "5",
+                                "6",
+                                "7",
+                                "8",
+                                "9",
+                                "10",
+                                "11",
+                                "12",
+                                "13",
+                                "14",
+                                "15"
+                            ]
+                        }
+                    },
+                    "value": [
+                        0.1461023,
+                        0.14775996,
+                        0.1502477,
+                        0.15115042,
+                        0.14594334,
+                        0.14698513,
+                        0.14808824,
+                        0.14581734,
+                        0.14565359,
+                        0.1499929,
+                        0.14930783,
+                        0.14628474,
+                        0.14837149,
+                        0.14902583,
+                        0.14704679,
+                        0.14818431
+                    ]
+                },
+                {
+                    "type": "integer",
+                    "attributes": {
+                        "class": {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "factor"
+                            ]
+                        },
+                        "levels": {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "0",
+                                "1",
+                                "2",
+                                "3",
+                                "4",
+                                "5",
+                                "6",
+                                "7",
+                                "8",
+                                "9",
+                                "10",
+                                "11",
+                                "12",
+                                "13",
+                                "14",
+                                "15"
+                            ]
+                        }
+                    },
+                    "value": [
+                        "NA"
+                    ]
+                },
+                {
+                    "type": "double",
+                    "attributes": {},
+                    "value": [
+                        "NA"
+                    ]
+                },
+                {
+                    "type": "double",
+                    "attributes": {},
+                    "value": [
+                        "NA"
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "list",
+            "attributes": {
+                "names": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "node",
+                        "parents",
+                        "children",
+                        "dparents",
+                        "gparents",
+                        "dlevels",
+                        "coefficients",
+                        "sd",
+                        "configs",
+                        "residuals",
+                        "fitted.values"
+                    ]
+                },
+                "class": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "bn.fit.cgnode"
+                    ]
+                }
+            },
+            "value": [
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "NDVI08"
+                    ]
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "Treatment",
+                        "SPAD06",
+                        "SPAD08"
+                    ]
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "Anthoc",
+                        "pH",
+                        "GrapeW"
+                    ]
+                },
+                {
+                    "type": "integer",
+                    "attributes": {},
+                    "value": [
+                        1
+                    ]
+                },
+                {
+                    "type": "integer",
+                    "attributes": {},
+                    "value": [
+                        2,
+                        3
+                    ]
+                },
+                {
+                    "type": "list",
+                    "attributes": {
+                        "names": {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "Treatment"
+                            ]
+                        }
+                    },
+                    "value": [
+                        {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "T1a",
+                                "T1b",
+                                "T2a",
+                                "T2b",
+                                "T3a",
+                                "T3b",
+                                "T4a",
+                                "T4b",
+                                "T5a",
+                                "T5b",
+                                "T6a",
+                                "T6b",
+                                "T7a",
+                                "T7b",
+                                "T8a",
+                                "T8b"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "double",
+                    "attributes": {
+                        "dim": {
+                            "type": "integer",
+                            "attributes": {},
+                            "value": [
+                                3,
+                                16
+                            ]
+                        },
+                        "dimnames": {
+                            "type": "list",
+                            "attributes": {},
+                            "value": [
+                                {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "(Intercept)",
+                                        "SPAD06",
+                                        "SPAD08"
+                                    ]
+                                },
+                                {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "0",
+                                        "1",
+                                        "2",
+                                        "3",
+                                        "4",
+                                        "5",
+                                        "6",
+                                        "7",
+                                        "8",
+                                        "9",
+                                        "10",
+                                        "11",
+                                        "12",
+                                        "13",
+                                        "14",
+                                        "15"
+                                    ]
+                                }
+                            ]
+                        }
+                    },
+                    "value": [
+                        -0.02167563,
+                        0.07203281,
+                        0.50166587,
+                        -0.02167282,
+                        0.0864237,
+                        0.49944961,
+                        -0.02438684,
+                        0.10285322,
+                        0.46531822,
+                        -0.02076855,
+                        0.10981543,
+                        0.47551816,
+                        -0.01395579,
+                        0.17466994,
+                        0.46605864,
+                        -0.01570829,
+                        0.08205763,
+                        0.46448474,
+                        -0.01821013,
+                        0.16605024,
+                        0.46353534,
+                        -0.01217339,
+                        0.11915541,
+                        0.46218352,
+                        0.00312764,
+                        0.1693258,
+                        0.48309985,
+                        0.01063953,
+                        0.13443557,
+                        0.46641267,
+                        6.01329903e-06,
+                        0.14616262,
+                        0.47801966,
+                        0.00710965,
+                        0.18315147,
+                        0.46372326,
+                        0.00836583,
+                        0.10390207,
+                        0.46936378,
+                        0.00871831,
+                        0.11311527,
+                        0.48034847,
+                        0.01009736,
+                        0.12495044,
+                        0.4732812,
+                        0.01097362,
+                        0.06352562,
+                        0.48834982
+                    ]
+                },
+                {
+                    "type": "double",
+                    "attributes": {
+                        "names": {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "0",
+                                "1",
+                                "2",
+                                "3",
+                                "4",
+                                "5",
+                                "6",
+                                "7",
+                                "8",
+                                "9",
+                                "10",
+                                "11",
+                                "12",
+                                "13",
+                                "14",
+                                "15"
+                            ]
+                        }
+                    },
+                    "value": [
+                        0.11347626,
+                        0.11294444,
+                        0.11230702,
+                        0.11281333,
+                        0.11173097,
+                        0.11425865,
+                        0.11562994,
+                        0.11428183,
+                        0.11180052,
+                        0.11203581,
+                        0.11454859,
+                        0.11460086,
+                        0.11229379,
+                        0.11150291,
+                        0.11621533,
+                        0.11576486
+                    ]
+                },
+                {
+                    "type": "integer",
+                    "attributes": {
+                        "class": {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "factor"
+                            ]
+                        },
+                        "levels": {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "0",
+                                "1",
+                                "2",
+                                "3",
+                                "4",
+                                "5",
+                                "6",
+                                "7",
+                                "8",
+                                "9",
+                                "10",
+                                "11",
+                                "12",
+                                "13",
+                                "14",
+                                "15"
+                            ]
+                        }
+                    },
+                    "value": [
+                        "NA"
+                    ]
+                },
+                {
+                    "type": "double",
+                    "attributes": {},
+                    "value": [
+                        "NA"
+                    ]
+                },
+                {
+                    "type": "double",
+                    "attributes": {},
+                    "value": [
+                        "NA"
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "list",
+            "attributes": {
+                "names": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "node",
+                        "parents",
+                        "children",
+                        "dparents",
+                        "gparents",
+                        "dlevels",
+                        "coefficients",
+                        "sd",
+                        "configs",
+                        "residuals",
+                        "fitted.values"
+                    ]
+                },
+                "class": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "bn.fit.cgnode"
+                    ]
+                }
+            },
+            "value": [
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "SPAD06"
+                    ]
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "Treatment"
+                    ]
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "Anthoc",
+                        "Potass",
+                        "NDVI08",
+                        "pH",
+                        "SPAD08",
+                        "GrapeW"
+                    ]
+                },
+                {
+                    "type": "integer",
+                    "attributes": {},
+                    "value": [
+                        1
+                    ]
+                },
+                {
+                    "type": "integer",
+                    "attributes": {},
+                    "value": []
+                },
+                {
+                    "type": "list",
+                    "attributes": {
+                        "names": {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "Treatment"
+                            ]
+                        }
+                    },
+                    "value": [
+                        {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "T1a",
+                                "T1b",
+                                "T2a",
+                                "T2b",
+                                "T3a",
+                                "T3b",
+                                "T4a",
+                                "T4b",
+                                "T5a",
+                                "T5b",
+                                "T6a",
+                                "T6b",
+                                "T7a",
+                                "T7b",
+                                "T8a",
+                                "T8b"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "double",
+                    "attributes": {
+                        "dim": {
+                            "type": "integer",
+                            "attributes": {},
+                            "value": [
+                                1,
+                                16
+                            ]
+                        },
+                        "dimnames": {
+                            "type": "list",
+                            "attributes": {},
+                            "value": [
+                                {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "(Intercept)"
+                                    ]
+                                },
+                                {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "0",
+                                        "1",
+                                        "2",
+                                        "3",
+                                        "4",
+                                        "5",
+                                        "6",
+                                        "7",
+                                        "8",
+                                        "9",
+                                        "10",
+                                        "11",
+                                        "12",
+                                        "13",
+                                        "14",
+                                        "15"
+                                    ]
+                                }
+                            ]
+                        }
+                    },
+                    "value": [
+                        0.01292216,
+                        0.01784544,
+                        0.00614237,
+                        0.01960191,
+                        -0.01547395,
+                        0.00139379,
+                        -0.02404262,
+                        -0.00978515,
+                        -0.01364611,
+                        -0.01428823,
+                        0.00082399,
+                        0.00731158,
+                        -0.02848331,
+                        -0.01158086,
+                        0.00536946,
+                        -0.00284935
+                    ]
+                },
+                {
+                    "type": "double",
+                    "attributes": {
+                        "names": {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "0",
+                                "1",
+                                "2",
+                                "3",
+                                "4",
+                                "5",
+                                "6",
+                                "7",
+                                "8",
+                                "9",
+                                "10",
+                                "11",
+                                "12",
+                                "13",
+                                "14",
+                                "15"
+                            ]
+                        }
+                    },
+                    "value": [
+                        0.12112855,
+                        0.12152095,
+                        0.11737591,
+                        0.10889168,
+                        0.09641496,
+                        0.11738134,
+                        0.12461661,
+                        0.1341674,
+                        0.12566151,
+                        0.11350068,
+                        0.12895538,
+                        0.10273155,
+                        0.12482847,
+                        0.11909057,
+                        0.12482508,
+                        0.1202029
+                    ]
+                },
+                {
+                    "type": "integer",
+                    "attributes": {
+                        "class": {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "factor"
+                            ]
+                        },
+                        "levels": {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "0",
+                                "1",
+                                "2",
+                                "3",
+                                "4",
+                                "5",
+                                "6",
+                                "7",
+                                "8",
+                                "9",
+                                "10",
+                                "11",
+                                "12",
+                                "13",
+                                "14",
+                                "15"
+                            ]
+                        }
+                    },
+                    "value": [
+                        "NA"
+                    ]
+                },
+                {
+                    "type": "double",
+                    "attributes": {},
+                    "value": [
+                        "NA"
+                    ]
+                },
+                {
+                    "type": "double",
+                    "attributes": {},
+                    "value": [
+                        "NA"
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "list",
+            "attributes": {
+                "names": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "node",
+                        "parents",
+                        "children",
+                        "dparents",
+                        "gparents",
+                        "dlevels",
+                        "coefficients",
+                        "sd",
+                        "configs",
+                        "residuals",
+                        "fitted.values"
+                    ]
+                },
+                "class": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "bn.fit.cgnode"
+                    ]
+                }
+            },
+            "value": [
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "Brix"
+                    ]
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "Treatment",
+                        "Anthoc"
+                    ]
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "pH",
+                        "GrapeW"
+                    ]
+                },
+                {
+                    "type": "integer",
+                    "attributes": {},
+                    "value": [
+                        1
+                    ]
+                },
+                {
+                    "type": "integer",
+                    "attributes": {},
+                    "value": [
+                        2
+                    ]
+                },
+                {
+                    "type": "list",
+                    "attributes": {
+                        "names": {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "Treatment"
+                            ]
+                        }
+                    },
+                    "value": [
+                        {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "T1a",
+                                "T1b",
+                                "T2a",
+                                "T2b",
+                                "T3a",
+                                "T3b",
+                                "T4a",
+                                "T4b",
+                                "T5a",
+                                "T5b",
+                                "T6a",
+                                "T6b",
+                                "T7a",
+                                "T7b",
+                                "T8a",
+                                "T8b"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "double",
+                    "attributes": {
+                        "dim": {
+                            "type": "integer",
+                            "attributes": {},
+                            "value": [
+                                2,
+                                16
+                            ]
+                        },
+                        "dimnames": {
+                            "type": "list",
+                            "attributes": {},
+                            "value": [
+                                {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "(Intercept)",
+                                        "Anthoc"
+                                    ]
+                                },
+                                {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "0",
+                                        "1",
+                                        "2",
+                                        "3",
+                                        "4",
+                                        "5",
+                                        "6",
+                                        "7",
+                                        "8",
+                                        "9",
+                                        "10",
+                                        "11",
+                                        "12",
+                                        "13",
+                                        "14",
+                                        "15"
+                                    ]
+                                }
+                            ]
+                        }
+                    },
+                    "value": [
+                        -0.06322725,
+                        0.09002221,
+                        0.02013251,
+                        0.08000783,
+                        -0.03958767,
+                        0.09871573,
+                        0.02602263,
+                        0.04160639,
+                        -0.02117996,
+                        0.15437113,
+                        0.06035935,
+                        0.09372911,
+                        -0.01998939,
+                        0.10942968,
+                        0.06048589,
+                        0.06763764,
+                        -0.06928993,
+                        0.16872256,
+                        -0.00654384,
+                        0.0724884,
+                        -0.0421265,
+                        0.10815186,
+                        0.01578837,
+                        0.04334146,
+                        -0.0333045,
+                        0.11847035,
+                        0.03297492,
+                        0.08755407,
+                        -0.0015369,
+                        0.08654718,
+                        0.05697559,
+                        0.08614473
+                    ]
+                },
+                {
+                    "type": "double",
+                    "attributes": {
+                        "names": {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "0",
+                                "1",
+                                "2",
+                                "3",
+                                "4",
+                                "5",
+                                "6",
+                                "7",
+                                "8",
+                                "9",
+                                "10",
+                                "11",
+                                "12",
+                                "13",
+                                "14",
+                                "15"
+                            ]
+                        }
+                    },
+                    "value": [
+                        0.0545295,
+                        0.0548893,
+                        0.05476385,
+                        0.05532135,
+                        0.04642675,
+                        0.08764981,
+                        0.06226679,
+                        0.06413366,
+                        0.06473815,
+                        0.07313524,
+                        0.04332304,
+                        0.06227463,
+                        0.05723691,
+                        0.062776,
+                        0.0552756,
+                        0.06142776
+                    ]
+                },
+                {
+                    "type": "integer",
+                    "attributes": {
+                        "class": {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "factor"
+                            ]
+                        },
+                        "levels": {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "0",
+                                "1",
+                                "2",
+                                "3",
+                                "4",
+                                "5",
+                                "6",
+                                "7",
+                                "8",
+                                "9",
+                                "10",
+                                "11",
+                                "12",
+                                "13",
+                                "14",
+                                "15"
+                            ]
+                        }
+                    },
+                    "value": [
+                        "NA"
+                    ]
+                },
+                {
+                    "type": "double",
+                    "attributes": {},
+                    "value": [
+                        "NA"
+                    ]
+                },
+                {
+                    "type": "double",
+                    "attributes": {},
+                    "value": [
+                        "NA"
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "list",
+            "attributes": {
+                "names": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "node",
+                        "parents",
+                        "children",
+                        "coefficients",
+                        "sd",
+                        "residuals",
+                        "fitted.values"
+                    ]
+                },
+                "class": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "bn.fit.gnode"
+                    ]
+                }
+            },
+            "value": [
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "pH"
+                    ]
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "Anthoc",
+                        "Potass",
+                        "NDVI08",
+                        "SPAD06",
+                        "Brix",
+                        "SPAD08"
+                    ]
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "GrapeW"
+                    ]
+                },
+                {
+                    "type": "double",
+                    "attributes": {
+                        "names": {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "(Intercept)",
+                                "Anthoc",
+                                "Potass",
+                                "NDVI08",
+                                "SPAD06",
+                                "Brix",
+                                "SPAD08"
+                            ]
+                        }
+                    },
+                    "value": [
+                        -0.0006245,
+                        -0.01833715,
+                        0.06182642,
+                        0.05324226,
+                        0.13219056,
+                        0.27242322,
+                        0.01842075
+                    ]
+                },
+                {
+                    "type": "double",
+                    "attributes": {},
+                    "value": [
+                        0.02857144
+                    ]
+                },
+                {
+                    "type": "double",
+                    "attributes": {},
+                    "value": [
+                        "NA"
+                    ]
+                },
+                {
+                    "type": "double",
+                    "attributes": {},
+                    "value": [
+                        "NA"
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "list",
+            "attributes": {
+                "names": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "node",
+                        "parents",
+                        "children",
+                        "coefficients",
+                        "sd",
+                        "residuals",
+                        "fitted.values"
+                    ]
+                },
+                "class": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "bn.fit.gnode"
+                    ]
+                }
+            },
+            "value": [
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "SPAD08"
+                    ]
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "SPAD06"
+                    ]
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "Anthoc",
+                        "NDVI08",
+                        "pH",
+                        "GrapeW"
+                    ]
+                },
+                {
+                    "type": "double",
+                    "attributes": {
+                        "names": {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "(Intercept)",
+                                "SPAD06"
+                            ]
+                        }
+                    },
+                    "value": [
+                        0.00375532,
+                        0.82425159
+                    ]
+                },
+                {
+                    "type": "double",
+                    "attributes": {},
+                    "value": [
+                        0.09293646
+                    ]
+                },
+                {
+                    "type": "double",
+                    "attributes": {},
+                    "value": [
+                        "NA"
+                    ]
+                },
+                {
+                    "type": "double",
+                    "attributes": {},
+                    "value": [
+                        "NA"
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "list",
+            "attributes": {
+                "names": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "node",
+                        "parents",
+                        "children",
+                        "dparents",
+                        "gparents",
+                        "dlevels",
+                        "coefficients",
+                        "sd",
+                        "configs",
+                        "residuals",
+                        "fitted.values"
+                    ]
+                },
+                "class": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "bn.fit.cgnode"
+                    ]
+                }
+            },
+            "value": [
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "GrapeW"
+                    ]
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "Treatment",
+                        "Anthoc",
+                        "Potass",
+                        "NDVI08",
+                        "SPAD06",
+                        "Brix",
+                        "pH",
+                        "SPAD08"
+                    ]
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": []
+                },
+                {
+                    "type": "integer",
+                    "attributes": {},
+                    "value": [
+                        1
+                    ]
+                },
+                {
+                    "type": "integer",
+                    "attributes": {},
+                    "value": [
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7,
+                        8
+                    ]
+                },
+                {
+                    "type": "list",
+                    "attributes": {
+                        "names": {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "Treatment"
+                            ]
+                        }
+                    },
+                    "value": [
+                        {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "T1a",
+                                "T1b",
+                                "T2a",
+                                "T2b",
+                                "T3a",
+                                "T3b",
+                                "T4a",
+                                "T4b",
+                                "T5a",
+                                "T5b",
+                                "T6a",
+                                "T6b",
+                                "T7a",
+                                "T7b",
+                                "T8a",
+                                "T8b"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "double",
+                    "attributes": {
+                        "dim": {
+                            "type": "integer",
+                            "attributes": {},
+                            "value": [
+                                8,
+                                16
+                            ]
+                        },
+                        "dimnames": {
+                            "type": "list",
+                            "attributes": {},
+                            "value": [
+                                {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "(Intercept)",
+                                        "Anthoc",
+                                        "Potass",
+                                        "NDVI08",
+                                        "SPAD06",
+                                        "Brix",
+                                        "pH",
+                                        "SPAD08"
+                                    ]
+                                },
+                                {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "0",
+                                        "1",
+                                        "2",
+                                        "3",
+                                        "4",
+                                        "5",
+                                        "6",
+                                        "7",
+                                        "8",
+                                        "9",
+                                        "10",
+                                        "11",
+                                        "12",
+                                        "13",
+                                        "14",
+                                        "15"
+                                    ]
+                                }
+                            ]
+                        }
+                    },
+                    "value": [
+                        0.01611267,
+                        -0.23414983,
+                        -0.40350553,
+                        0.64141715,
+                        0.97790842,
+                        -1.95257075,
+                        0.81648762,
+                        0.66105506,
+                        0.05354086,
+                        -0.30601317,
+                        -0.44287235,
+                        0.65602478,
+                        0.94329382,
+                        -1.5073422,
+                        -0.07546893,
+                        0.65563657,
+                        -0.13890529,
+                        -0.3320273,
+                        -0.44998,
+                        0.63750047,
+                        1.04310497,
+                        -1.75586217,
+                        0.72347862,
+                        0.58845926,
+                        -0.20298756,
+                        -0.39925107,
+                        -0.48055677,
+                        0.53112933,
+                        1.19062258,
+                        -1.5215951,
+                        0.17797601,
+                        0.57304336,
+                        0.04340094,
+                        -0.40856171,
+                        -0.39821857,
+                        0.52828737,
+                        1.3186556,
+                        -1.59593172,
+                        0.19969896,
+                        0.65145482,
+                        0.07953557,
+                        -0.24394071,
+                        -0.48046091,
+                        0.61762893,
+                        0.83673048,
+                        -1.86305245,
+                        0.89777235,
+                        0.62582018,
+                        -0.20690786,
+                        -0.34716991,
+                        -0.46824116,
+                        0.56408793,
+                        1.08859378,
+                        -1.74618705,
+                        0.27171728,
+                        0.64678935,
+                        -0.17760351,
+                        -0.3516908,
+                        -0.45506707,
+                        0.60682985,
+                        1.08162685,
+                        -1.44409759,
+                        0.11066794,
+                        0.64681384,
+                        0.20742236,
+                        -0.27383934,
+                        -0.44106183,
+                        0.67079897,
+                        1.50822916,
+                        -1.68300698,
+                        0.38948401,
+                        0.52187055,
+                        0.22797755,
+                        -0.38628338,
+                        -0.56826239,
+                        0.72821036,
+                        1.34093556,
+                        -1.47091738,
+                        -0.26587719,
+                        0.5810922,
+                        -0.06269909,
+                        -0.33065913,
+                        -0.48850188,
+                        0.57349949,
+                        0.95457731,
+                        -1.51535202,
+                        0.32558276,
+                        0.6511662,
+                        -0.06555004,
+                        -0.34368257,
+                        -0.47533889,
+                        0.62358394,
+                        1.53812937,
+                        -1.64987841,
+                        0.28121023,
+                        0.53866478,
+                        0.17663088,
+                        -0.31440137,
+                        -0.33598222,
+                        0.58507054,
+                        0.81414425,
+                        -1.68067565,
+                        0.66109841,
+                        0.70219103,
+                        0.17513244,
+                        -0.35212045,
+                        -0.57392756,
+                        0.57020447,
+                        1.16725826,
+                        -1.60659183,
+                        0.58320524,
+                        0.53154133,
+                        -0.0736927,
+                        -0.26947199,
+                        -0.39048002,
+                        0.76196974,
+                        1.40300559,
+                        -1.64704352,
+                        0.74424693,
+                        0.48778484,
+                        -0.11163294,
+                        -0.3704712,
+                        -0.49574705,
+                        0.66522365,
+                        1.0501556,
+                        -1.53048827,
+                        0.37943147,
+                        0.5686367
+                    ]
+                },
+                {
+                    "type": "double",
+                    "attributes": {
+                        "names": {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "0",
+                                "1",
+                                "2",
+                                "3",
+                                "4",
+                                "5",
+                                "6",
+                                "7",
+                                "8",
+                                "9",
+                                "10",
+                                "11",
+                                "12",
+                                "13",
+                                "14",
+                                "15"
+                            ]
+                        }
+                    },
+                    "value": [
+                        0.39499679,
+                        0.41150835,
+                        0.40899853,
+                        0.43986706,
+                        0.42130709,
+                        0.39078397,
+                        0.41437329,
+                        0.41587738,
+                        0.39942899,
+                        0.44791866,
+                        0.43103648,
+                        0.4147258,
+                        0.39909501,
+                        0.42696008,
+                        0.39345581,
+                        0.41970966
+                    ]
+                },
+                {
+                    "type": "integer",
+                    "attributes": {
+                        "class": {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "factor"
+                            ]
+                        },
+                        "levels": {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "0",
+                                "1",
+                                "2",
+                                "3",
+                                "4",
+                                "5",
+                                "6",
+                                "7",
+                                "8",
+                                "9",
+                                "10",
+                                "11",
+                                "12",
+                                "13",
+                                "14",
+                                "15"
+                            ]
+                        }
+                    },
+                    "value": [
+                        "NA"
+                    ]
+                },
+                {
+                    "type": "double",
+                    "attributes": {},
+                    "value": [
+                        "NA"
+                    ]
+                },
+                {
+                    "type": "double",
+                    "attributes": {},
+                    "value": [
+                        "NA"
+                    ]
+                }
+            ]
+        }
+    ]
+}

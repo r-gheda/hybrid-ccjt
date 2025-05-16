@@ -1,0 +1,403 @@
+{
+    "type": "list",
+    "attributes": {
+        "names": {
+            "type": "character",
+            "attributes": {},
+            "value": [
+                "H",
+                "C",
+                "A",
+                "D"
+            ]
+        },
+        "class": {
+            "type": "character",
+            "attributes": {},
+            "value": [
+                "bn.fit",
+                "bn.fit.dnet"
+            ]
+        }
+    },
+    "value": [
+        {
+            "type": "list",
+            "attributes": {
+                "names": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "node",
+                        "parents",
+                        "children",
+                        "prob"
+                    ]
+                },
+                "class": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "bn.fit.dnode"
+                    ]
+                }
+            },
+            "value": [
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "H"
+                    ]
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "A"
+                    ]
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": []
+                },
+                {
+                    "type": "double",
+                    "attributes": {
+                        "dim": {
+                            "type": "integer",
+                            "attributes": {},
+                            "value": [
+                                2,
+                                3
+                            ]
+                        },
+                        "class": {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "table"
+                            ]
+                        },
+                        "dimnames": {
+                            "type": "list",
+                            "attributes": {
+                                "names": {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "H",
+                                        "A"
+                                    ]
+                                }
+                            },
+                            "value": [
+                                {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "none",
+                                        "any"
+                                    ]
+                                },
+                                {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "young",
+                                        "adult",
+                                        "old"
+                                    ]
+                                }
+                            ]
+                        }
+                    },
+                    "value": [
+                        0.88235294,
+                        0.11764706,
+                        0.76061655,
+                        0.23938345,
+                        0.58417266,
+                        0.41582734
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "list",
+            "attributes": {
+                "names": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "node",
+                        "parents",
+                        "children",
+                        "prob"
+                    ]
+                },
+                "class": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "bn.fit.dnode"
+                    ]
+                }
+            },
+            "value": [
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "C"
+                    ]
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": []
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "A"
+                    ]
+                },
+                {
+                    "type": "double",
+                    "attributes": {
+                        "dim": {
+                            "type": "integer",
+                            "attributes": {},
+                            "value": [
+                                3
+                            ]
+                        },
+                        "class": {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "table"
+                            ]
+                        },
+                        "dimnames": {
+                            "type": "list",
+                            "attributes": {},
+                            "value": [
+                                {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "none",
+                                        "mild",
+                                        "severe"
+                                    ]
+                                }
+                            ]
+                        }
+                    },
+                    "value": [
+                        0.723,
+                        0.235,
+                        0.042
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "list",
+            "attributes": {
+                "names": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "node",
+                        "parents",
+                        "children",
+                        "prob"
+                    ]
+                },
+                "class": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "bn.fit.dnode"
+                    ]
+                }
+            },
+            "value": [
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "A"
+                    ]
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "C"
+                    ]
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "H"
+                    ]
+                },
+                {
+                    "type": "double",
+                    "attributes": {
+                        "dim": {
+                            "type": "integer",
+                            "attributes": {},
+                            "value": [
+                                3,
+                                3
+                            ]
+                        },
+                        "class": {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "table"
+                            ]
+                        },
+                        "dimnames": {
+                            "type": "list",
+                            "attributes": {
+                                "names": {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "A",
+                                        "C"
+                                    ]
+                                }
+                            },
+                            "value": [
+                                {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "young",
+                                        "adult",
+                                        "old"
+                                    ]
+                                },
+                                {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "none",
+                                        "mild",
+                                        "severe"
+                                    ]
+                                }
+                            ]
+                        }
+                    },
+                    "value": [
+                        0.42185339,
+                        0.4665086,
+                        0.11163802,
+                        0.15440729,
+                        0.4006079,
+                        0.4449848,
+                        0.14285714,
+                        0.54081633,
+                        0.31632653
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "list",
+            "attributes": {
+                "names": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "node",
+                        "parents",
+                        "children",
+                        "prob"
+                    ]
+                },
+                "class": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "bn.fit.dnode"
+                    ]
+                }
+            },
+            "value": [
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "D"
+                    ]
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": []
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": []
+                },
+                {
+                    "type": "double",
+                    "attributes": {
+                        "dim": {
+                            "type": "integer",
+                            "attributes": {},
+                            "value": [
+                                5
+                            ]
+                        },
+                        "class": {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "table"
+                            ]
+                        },
+                        "dimnames": {
+                            "type": "list",
+                            "attributes": {},
+                            "value": [
+                                {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "[-7.0618,-0.784467]",
+                                        "(-0.784467,0.477272]",
+                                        "(0.477272,1.57553]",
+                                        "(1.57553,2.87335]",
+                                        "(2.87335,9.04152]"
+                                    ]
+                                }
+                            ]
+                        }
+                    },
+                    "value": [
+                        0.2,
+                        0.2,
+                        0.2,
+                        0.2,
+                        0.2
+                    ]
+                }
+            ]
+        }
+    ]
+}

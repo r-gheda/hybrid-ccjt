@@ -1,0 +1,209 @@
+{
+    "type": "list",
+    "attributes": {
+        "names": {
+            "type": "character",
+            "attributes": {},
+            "value": [
+                "Treatment",
+                "Anthoc"
+            ]
+        },
+        "class": {
+            "type": "character",
+            "attributes": {},
+            "value": [
+                "bn.fit",
+                "bn.fit.cgnet"
+            ]
+        }
+    },
+    "value": [
+        {
+            "type": "list",
+            "attributes": {
+                "names": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "node",
+                        "parents",
+                        "children",
+                        "prob"
+                    ]
+                },
+                "class": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "bn.fit.dnode"
+                    ]
+                }
+            },
+            "value": [
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "Treatment"
+                    ]
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": []
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": []
+                },
+                {
+                    "type": "double",
+                    "attributes": {
+                        "dim": {
+                            "type": "integer",
+                            "attributes": {},
+                            "value": [
+                                16
+                            ]
+                        },
+                        "class": {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "table"
+                            ]
+                        },
+                        "dimnames": {
+                            "type": "list",
+                            "attributes": {},
+                            "value": [
+                                {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "T1a",
+                                        "T1b",
+                                        "T2a",
+                                        "T2b",
+                                        "T3a",
+                                        "T3b",
+                                        "T4a",
+                                        "T4b",
+                                        "T5a",
+                                        "T5b",
+                                        "T6a",
+                                        "T6b",
+                                        "T7a",
+                                        "T7b",
+                                        "T8a",
+                                        "T8b"
+                                    ]
+                                }
+                            ]
+                        }
+                    },
+                    "value": [
+                        0.0568,
+                        0.06106667,
+                        0.05253333,
+                        0.06586667,
+                        0.0544,
+                        0.06133333,
+                        0.06533333,
+                        0.06853333,
+                        0.0616,
+                        0.07013333,
+                        0.06533333,
+                        0.064,
+                        0.06213333,
+                        0.06693333,
+                        0.06106667,
+                        0.06293333
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "list",
+            "attributes": {
+                "names": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "node",
+                        "parents",
+                        "children",
+                        "coefficients",
+                        "sd",
+                        "residuals",
+                        "fitted.values"
+                    ]
+                },
+                "class": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "bn.fit.gnode"
+                    ]
+                }
+            },
+            "value": [
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "Anthoc"
+                    ]
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": []
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": []
+                },
+                {
+                    "type": "double",
+                    "attributes": {
+                        "names": {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "(Intercept)"
+                            ]
+                        }
+                    },
+                    "value": [
+                        0.00598448
+                    ]
+                },
+                {
+                    "type": "double",
+                    "attributes": {},
+                    "value": [
+                        0.37894079
+                    ]
+                },
+                {
+                    "type": "double",
+                    "attributes": {},
+                    "value": [
+                        "NA"
+                    ]
+                },
+                {
+                    "type": "double",
+                    "attributes": {},
+                    "value": [
+                        "NA"
+                    ]
+                }
+            ]
+        }
+    ]
+}

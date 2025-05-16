@@ -1,0 +1,563 @@
+{
+    "type": "list",
+    "attributes": {
+        "names": {
+            "type": "character",
+            "attributes": {},
+            "value": [
+                "A",
+                "T",
+                "I",
+                "O"
+            ]
+        },
+        "class": {
+            "type": "character",
+            "attributes": {},
+            "value": [
+                "bn.fit",
+                "bn.fit.cgnet"
+            ]
+        }
+    },
+    "value": [
+        {
+            "type": "list",
+            "attributes": {
+                "names": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "node",
+                        "parents",
+                        "children",
+                        "prob"
+                    ]
+                },
+                "class": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "bn.fit.dnode"
+                    ]
+                }
+            },
+            "value": [
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "A"
+                    ]
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": []
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "I",
+                        "O"
+                    ]
+                },
+                {
+                    "type": "double",
+                    "attributes": {
+                        "dim": {
+                            "type": "integer",
+                            "attributes": {},
+                            "value": [
+                                3
+                            ]
+                        },
+                        "class": {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "table"
+                            ]
+                        },
+                        "dimnames": {
+                            "type": "list",
+                            "attributes": {},
+                            "value": [
+                                {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "young",
+                                        "adult",
+                                        "old"
+                                    ]
+                                }
+                            ]
+                        }
+                    },
+                    "value": [
+                        0.352,
+                        0.44128571,
+                        0.20671429
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "list",
+            "attributes": {
+                "names": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "node",
+                        "parents",
+                        "children",
+                        "coefficients",
+                        "sd",
+                        "residuals",
+                        "fitted.values"
+                    ]
+                },
+                "class": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "bn.fit.gnode"
+                    ]
+                }
+            },
+            "value": [
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "T"
+                    ]
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "I",
+                        "O"
+                    ]
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": []
+                },
+                {
+                    "type": "double",
+                    "attributes": {
+                        "names": {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "(Intercept)",
+                                "I",
+                                "O"
+                            ]
+                        }
+                    },
+                    "value": [
+                        120.23569087,
+                        1.01996899,
+                        1.04892188
+                    ]
+                },
+                {
+                    "type": "double",
+                    "attributes": {},
+                    "value": [
+                        9.96191445
+                    ]
+                },
+                {
+                    "type": "double",
+                    "attributes": {},
+                    "value": [
+                        "NA"
+                    ]
+                },
+                {
+                    "type": "double",
+                    "attributes": {},
+                    "value": [
+                        "NA"
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "list",
+            "attributes": {
+                "names": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "node",
+                        "parents",
+                        "children",
+                        "dparents",
+                        "gparents",
+                        "dlevels",
+                        "coefficients",
+                        "sd",
+                        "configs",
+                        "residuals",
+                        "fitted.values"
+                    ]
+                },
+                "class": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "bn.fit.cgnode"
+                    ]
+                }
+            },
+            "value": [
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "I"
+                    ]
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "A"
+                    ]
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "T"
+                    ]
+                },
+                {
+                    "type": "integer",
+                    "attributes": {},
+                    "value": [
+                        1
+                    ]
+                },
+                {
+                    "type": "integer",
+                    "attributes": {},
+                    "value": []
+                },
+                {
+                    "type": "list",
+                    "attributes": {
+                        "names": {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "A"
+                            ]
+                        }
+                    },
+                    "value": [
+                        {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "young",
+                                "adult",
+                                "old"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "double",
+                    "attributes": {
+                        "dim": {
+                            "type": "integer",
+                            "attributes": {},
+                            "value": [
+                                1,
+                                3
+                            ]
+                        },
+                        "dimnames": {
+                            "type": "list",
+                            "attributes": {},
+                            "value": [
+                                {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "(Intercept)"
+                                    ]
+                                },
+                                {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "0",
+                                        "1",
+                                        "2"
+                                    ]
+                                }
+                            ]
+                        }
+                    },
+                    "value": [
+                        134.26555491,
+                        477.01309974,
+                        1394.57326198
+                    ]
+                },
+                {
+                    "type": "double",
+                    "attributes": {
+                        "names": {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "0",
+                                "1",
+                                "2"
+                            ]
+                        }
+                    },
+                    "value": [
+                        118.9284523,
+                        757.46284897,
+                        1768.84331197
+                    ]
+                },
+                {
+                    "type": "integer",
+                    "attributes": {
+                        "class": {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "factor"
+                            ]
+                        },
+                        "levels": {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "0",
+                                "1",
+                                "2"
+                            ]
+                        }
+                    },
+                    "value": [
+                        "NA"
+                    ]
+                },
+                {
+                    "type": "double",
+                    "attributes": {},
+                    "value": [
+                        "NA"
+                    ]
+                },
+                {
+                    "type": "double",
+                    "attributes": {},
+                    "value": [
+                        "NA"
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "list",
+            "attributes": {
+                "names": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "node",
+                        "parents",
+                        "children",
+                        "dparents",
+                        "gparents",
+                        "dlevels",
+                        "coefficients",
+                        "sd",
+                        "configs",
+                        "residuals",
+                        "fitted.values"
+                    ]
+                },
+                "class": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "bn.fit.cgnode"
+                    ]
+                }
+            },
+            "value": [
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "O"
+                    ]
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "A"
+                    ]
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "T"
+                    ]
+                },
+                {
+                    "type": "integer",
+                    "attributes": {},
+                    "value": [
+                        1
+                    ]
+                },
+                {
+                    "type": "integer",
+                    "attributes": {},
+                    "value": []
+                },
+                {
+                    "type": "list",
+                    "attributes": {
+                        "names": {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "A"
+                            ]
+                        }
+                    },
+                    "value": [
+                        {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "young",
+                                "adult",
+                                "old"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "double",
+                    "attributes": {
+                        "dim": {
+                            "type": "integer",
+                            "attributes": {},
+                            "value": [
+                                1,
+                                3
+                            ]
+                        },
+                        "dimnames": {
+                            "type": "list",
+                            "attributes": {},
+                            "value": [
+                                {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "(Intercept)"
+                                    ]
+                                },
+                                {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "0",
+                                        "1",
+                                        "2"
+                                    ]
+                                }
+                            ]
+                        }
+                    },
+                    "value": [
+                        59.66866524,
+                        179.70374349,
+                        360.47797856
+                    ]
+                },
+                {
+                    "type": "double",
+                    "attributes": {
+                        "names": {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "0",
+                                "1",
+                                "2"
+                            ]
+                        }
+                    },
+                    "value": [
+                        10.0225849,
+                        19.78820669,
+                        38.68105411
+                    ]
+                },
+                {
+                    "type": "integer",
+                    "attributes": {
+                        "class": {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "factor"
+                            ]
+                        },
+                        "levels": {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "0",
+                                "1",
+                                "2"
+                            ]
+                        }
+                    },
+                    "value": [
+                        "NA"
+                    ]
+                },
+                {
+                    "type": "double",
+                    "attributes": {},
+                    "value": [
+                        "NA"
+                    ]
+                },
+                {
+                    "type": "double",
+                    "attributes": {},
+                    "value": [
+                        "NA"
+                    ]
+                }
+            ]
+        }
+    ]
+}

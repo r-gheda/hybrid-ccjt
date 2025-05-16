@@ -1,0 +1,1034 @@
+{
+    "type": "list",
+    "attributes": {
+        "names": {
+            "type": "character",
+            "attributes": {},
+            "value": [
+                "Month",
+                "Zone",
+                "Year",
+                "t2m",
+                "so2",
+                "blh"
+            ]
+        },
+        "class": {
+            "type": "character",
+            "attributes": {},
+            "value": [
+                "bn.fit",
+                "bn.fit.dnet"
+            ]
+        }
+    },
+    "value": [
+        {
+            "type": "list",
+            "attributes": {
+                "names": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "node",
+                        "parents",
+                        "children",
+                        "prob"
+                    ]
+                },
+                "class": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "bn.fit.dnode"
+                    ]
+                }
+            },
+            "value": [
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "Month"
+                    ]
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": []
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "t2m",
+                        "blh"
+                    ]
+                },
+                {
+                    "type": "double",
+                    "attributes": {
+                        "dim": {
+                            "type": "integer",
+                            "attributes": {},
+                            "value": [
+                                12
+                            ]
+                        },
+                        "class": {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "table"
+                            ]
+                        },
+                        "dimnames": {
+                            "type": "list",
+                            "attributes": {},
+                            "value": [
+                                {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "01",
+                                        "02",
+                                        "03",
+                                        "04",
+                                        "05",
+                                        "06",
+                                        "07",
+                                        "08",
+                                        "09",
+                                        "10",
+                                        "11",
+                                        "12"
+                                    ]
+                                }
+                            ]
+                        }
+                    },
+                    "value": [
+                        0.08353333,
+                        0.07613333,
+                        0.08143333,
+                        0.08156667,
+                        0.08603333,
+                        0.0814,
+                        0.0838,
+                        0.0863,
+                        0.0801,
+                        0.0926,
+                        0.0822,
+                        0.0849
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "list",
+            "attributes": {
+                "names": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "node",
+                        "parents",
+                        "children",
+                        "prob"
+                    ]
+                },
+                "class": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "bn.fit.dnode"
+                    ]
+                }
+            },
+            "value": [
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "Zone"
+                    ]
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": []
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "so2"
+                    ]
+                },
+                {
+                    "type": "double",
+                    "attributes": {
+                        "dim": {
+                            "type": "integer",
+                            "attributes": {},
+                            "value": [
+                                31
+                            ]
+                        },
+                        "class": {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "table"
+                            ]
+                        },
+                        "dimnames": {
+                            "type": "list",
+                            "attributes": {},
+                            "value": [
+                                {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "Birkenhead Urban Area",
+                                        "Blackpool Urban Area",
+                                        "Bournemouth Urban Area",
+                                        "Brighton/Worthing/Littlehampton",
+                                        "Bristol Urban Area",
+                                        "Coventry/Bedworth",
+                                        "Eastern",
+                                        "East Midlands",
+                                        "Greater London Urban Area",
+                                        "Greater Manchester Urban Area",
+                                        "Kingston upon Hull",
+                                        "Leicester Urban Area",
+                                        "Liverpool Urban Area",
+                                        "North East",
+                                        "North West & Merseyside",
+                                        "Nottingham Urban Area",
+                                        "Portsmouth Urban Area",
+                                        "Preston Urban Area",
+                                        "Reading/Wokingham Urban Area",
+                                        "Sheffield Urban Area",
+                                        "Southampton Urban Area",
+                                        "South East",
+                                        "Southend Urban Area",
+                                        "South West",
+                                        "Teesside Urban Area",
+                                        "The Potteries",
+                                        "Tyneside",
+                                        "West Midlands",
+                                        "West Midlands Urban Area",
+                                        "West Yorkshire Urban Area",
+                                        "Yorkshire & Humberside"
+                                    ]
+                                }
+                            ]
+                        }
+                    },
+                    "value": [
+                        0.0054,
+                        0.01193333,
+                        0.0065,
+                        0.0182,
+                        0.01773333,
+                        0.01846667,
+                        0.0822,
+                        0.05576667,
+                        0.2176,
+                        0.06126667,
+                        0.01216667,
+                        0.01183333,
+                        0.01903333,
+                        0.02493333,
+                        0.05113333,
+                        0.0053,
+                        0.00633333,
+                        0.00626667,
+                        0.0113,
+                        0.02443333,
+                        0.00523333,
+                        0.06236667,
+                        0.00506667,
+                        0.0632,
+                        0.02273333,
+                        0.00456667,
+                        0.01193333,
+                        0.01893333,
+                        0.07716667,
+                        0.01843333,
+                        0.04256667
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "list",
+            "attributes": {
+                "names": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "node",
+                        "parents",
+                        "children",
+                        "prob"
+                    ]
+                },
+                "class": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "bn.fit.dnode"
+                    ]
+                }
+            },
+            "value": [
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "Year"
+                    ]
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "so2"
+                    ]
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": []
+                },
+                {
+                    "type": "double",
+                    "attributes": {
+                        "dim": {
+                            "type": "integer",
+                            "attributes": {},
+                            "value": [
+                                20,
+                                3
+                            ]
+                        },
+                        "class": {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "table"
+                            ]
+                        },
+                        "dimnames": {
+                            "type": "list",
+                            "attributes": {
+                                "names": {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "Year",
+                                        "so2"
+                                    ]
+                                }
+                            },
+                            "value": [
+                                {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "1981",
+                                        "1982",
+                                        "1983",
+                                        "1984",
+                                        "1985",
+                                        "1986",
+                                        "1987",
+                                        "1988",
+                                        "1989",
+                                        "1990",
+                                        "1991",
+                                        "1992",
+                                        "1993",
+                                        "1994",
+                                        "1995",
+                                        "1996",
+                                        "1997",
+                                        "1998",
+                                        "1999",
+                                        "2000"
+                                    ]
+                                },
+                                {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "[-650730,4.46219]",
+                                        "(4.46219,167.226]",
+                                        "(167.226,315117]"
+                                    ]
+                                }
+                            ]
+                        }
+                    },
+                    "value": [
+                        0.03816199,
+                        0.03556594,
+                        0.03660436,
+                        0.04517134,
+                        0.04153686,
+                        0.03400831,
+                        0.03894081,
+                        0.03660436,
+                        0.04646937,
+                        0.03816199,
+                        0.04049844,
+                        0.04958463,
+                        0.04101765,
+                        0.05244029,
+                        0.05244029,
+                        0.05841121,
+                        0.07372793,
+                        0.07943925,
+                        0.08566978,
+                        0.07554517,
+                        0.05054927,
+                        0.05013628,
+                        0.0523251,
+                        0.05116875,
+                        0.04848435,
+                        0.05112745,
+                        0.05315107,
+                        0.05327496,
+                        0.05273809,
+                        0.05199471,
+                        0.05187082,
+                        0.05323367,
+                        0.05170562,
+                        0.04947551,
+                        0.0498059,
+                        0.0471628,
+                        0.04831915,
+                        0.04377633,
+                        0.04794747,
+                        0.04175271,
+                        0.04705274,
+                        0.04446743,
+                        0.0532575,
+                        0.04912099,
+                        0.05015512,
+                        0.04705274,
+                        0.05015512,
+                        0.04498449,
+                        0.04084798,
+                        0.05532575,
+                        0.04963806,
+                        0.06256463,
+                        0.04395036,
+                        0.05894519,
+                        0.03619442,
+                        0.05635988,
+                        0.05842813,
+                        0.05687694,
+                        0.0434333,
+                        0.05118925
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "list",
+            "attributes": {
+                "names": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "node",
+                        "parents",
+                        "children",
+                        "prob"
+                    ]
+                },
+                "class": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "bn.fit.dnode"
+                    ]
+                }
+            },
+            "value": [
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "t2m"
+                    ]
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "Month",
+                        "blh"
+                    ]
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": []
+                },
+                {
+                    "type": "double",
+                    "attributes": {
+                        "dim": {
+                            "type": "integer",
+                            "attributes": {},
+                            "value": [
+                                3,
+                                12,
+                                3
+                            ]
+                        },
+                        "class": {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "table"
+                            ]
+                        },
+                        "dimnames": {
+                            "type": "list",
+                            "attributes": {
+                                "names": {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "t2m",
+                                        "Month",
+                                        "blh"
+                                    ]
+                                }
+                            },
+                            "value": [
+                                {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "[259.908,280.091]",
+                                        "(280.091,285.504]",
+                                        "(285.504,305.213]"
+                                    ]
+                                },
+                                {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "01",
+                                        "02",
+                                        "03",
+                                        "04",
+                                        "05",
+                                        "06",
+                                        "07",
+                                        "08",
+                                        "09",
+                                        "10",
+                                        "11",
+                                        "12"
+                                    ]
+                                },
+                                {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "[-1853.67,466.93]",
+                                        "(466.93,914.115]",
+                                        "(914.115,3372.13]"
+                                    ]
+                                }
+                            ]
+                        }
+                    },
+                    "value": [
+                        0.903125,
+                        0.09583333,
+                        0.00104167,
+                        0.87533512,
+                        0.12198391,
+                        0.00268097,
+                        0.75176305,
+                        0.23977433,
+                        0.00846262,
+                        0.64254703,
+                        0.33140376,
+                        0.0260492,
+                        0.23529412,
+                        0.58249641,
+                        0.18220947,
+                        0.07219662,
+                        0.44700461,
+                        0.48079877,
+                        0.00415512,
+                        0.25761773,
+                        0.73822715,
+                        0.00883838,
+                        0.31691919,
+                        0.67424242,
+                        0.04912281,
+                        0.50526316,
+                        0.44561404,
+                        0.27372627,
+                        0.5994006,
+                        0.12687313,
+                        0.66608238,
+                        0.31638913,
+                        0.01752848,
+                        0.87817704,
+                        0.11744084,
+                        0.00438212,
+                        0.76663147,
+                        0.22914467,
+                        0.00422386,
+                        0.78085642,
+                        0.20780856,
+                        0.01133501,
+                        0.57625146,
+                        0.40046566,
+                        0.02328289,
+                        0.45340751,
+                        0.46453408,
+                        0.08205841,
+                        0.11064426,
+                        0.50840336,
+                        0.38095238,
+                        0.01594203,
+                        0.34347826,
+                        0.64057971,
+                        0.00127551,
+                        0.11479592,
+                        0.88392857,
+                        0.00120482,
+                        0.12650602,
+                        0.87228916,
+                        0.00804598,
+                        0.31609195,
+                        0.67586207,
+                        0.11516854,
+                        0.59550562,
+                        0.28932584,
+                        0.40802676,
+                        0.53846154,
+                        0.05351171,
+                        0.64904863,
+                        0.3255814,
+                        0.02536998,
+                        0.59432387,
+                        0.36560935,
+                        0.04006678,
+                        0.64516129,
+                        0.32795699,
+                        0.02688172,
+                        0.392,
+                        0.53942857,
+                        0.06857143,
+                        0.243973,
+                        0.55834137,
+                        0.19768563,
+                        0.04358974,
+                        0.4025641,
+                        0.55384615,
+                        0.00817439,
+                        0.164396,
+                        0.82742961,
+                        0,
+                        0.04365079,
+                        0.95634921,
+                        0,
+                        0.03826267,
+                        0.96173733,
+                        0,
+                        0.17256637,
+                        0.82743363,
+                        0.06205924,
+                        0.51339915,
+                        0.42454161,
+                        0.19626168,
+                        0.61915888,
+                        0.18457944,
+                        0.4673913,
+                        0.45,
+                        0.0826087
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "list",
+            "attributes": {
+                "names": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "node",
+                        "parents",
+                        "children",
+                        "prob"
+                    ]
+                },
+                "class": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "bn.fit.dnode"
+                    ]
+                }
+            },
+            "value": [
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "so2"
+                    ]
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "Zone"
+                    ]
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "Year"
+                    ]
+                },
+                {
+                    "type": "double",
+                    "attributes": {
+                        "dim": {
+                            "type": "integer",
+                            "attributes": {},
+                            "value": [
+                                3,
+                                31
+                            ]
+                        },
+                        "class": {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "table"
+                            ]
+                        },
+                        "dimnames": {
+                            "type": "list",
+                            "attributes": {
+                                "names": {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "so2",
+                                        "Zone"
+                                    ]
+                                }
+                            },
+                            "value": [
+                                {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "[-650730,4.46219]",
+                                        "(4.46219,167.226]",
+                                        "(167.226,315117]"
+                                    ]
+                                },
+                                {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "Birkenhead Urban Area",
+                                        "Blackpool Urban Area",
+                                        "Bournemouth Urban Area",
+                                        "Brighton/Worthing/Littlehampton",
+                                        "Bristol Urban Area",
+                                        "Coventry/Bedworth",
+                                        "Eastern",
+                                        "East Midlands",
+                                        "Greater London Urban Area",
+                                        "Greater Manchester Urban Area",
+                                        "Kingston upon Hull",
+                                        "Leicester Urban Area",
+                                        "Liverpool Urban Area",
+                                        "North East",
+                                        "North West & Merseyside",
+                                        "Nottingham Urban Area",
+                                        "Portsmouth Urban Area",
+                                        "Preston Urban Area",
+                                        "Reading/Wokingham Urban Area",
+                                        "Sheffield Urban Area",
+                                        "Southampton Urban Area",
+                                        "South East",
+                                        "Southend Urban Area",
+                                        "South West",
+                                        "Teesside Urban Area",
+                                        "The Potteries",
+                                        "Tyneside",
+                                        "West Midlands",
+                                        "West Midlands Urban Area",
+                                        "West Yorkshire Urban Area",
+                                        "Yorkshire & Humberside"
+                                    ]
+                                }
+                            ]
+                        }
+                    },
+                    "value": [
+                        0.03703704,
+                        0.96296296,
+                        0,
+                        0.00558659,
+                        0.99441341,
+                        0,
+                        0.03076923,
+                        0.96923077,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0.03571429,
+                        0.96428571,
+                        0,
+                        0.01805054,
+                        0.98194946,
+                        0,
+                        0.44647202,
+                        0.55312247,
+                        0.00040552,
+                        0.4739988,
+                        0.00059773,
+                        0.52540347,
+                        0.07000613,
+                        0.92999387,
+                        0,
+                        0.42546246,
+                        0.00108814,
+                        0.5734494,
+                        0.05479452,
+                        0.94520548,
+                        0,
+                        0.10422535,
+                        0.89577465,
+                        0,
+                        0.0910683,
+                        0.9089317,
+                        0,
+                        0.10561497,
+                        0.89438503,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0.03773585,
+                        0.96226415,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0.0212766,
+                        0.9787234,
+                        0,
+                        0.03539823,
+                        0.96460177,
+                        0,
+                        0.053206,
+                        0.946794,
+                        0,
+                        0.1656051,
+                        0.8343949,
+                        0,
+                        0.02939604,
+                        0.97060396,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0.0242616,
+                        0.9757384,
+                        0,
+                        0.01906158,
+                        0.98093842,
+                        0,
+                        0.02189781,
+                        0.97810219,
+                        0,
+                        0.08659218,
+                        0.91340782,
+                        0,
+                        0.04225352,
+                        0.95774648,
+                        0,
+                        0.0475162,
+                        0.9524838,
+                        0,
+                        0.10126582,
+                        0.89873418,
+                        0,
+                        0.04933438,
+                        0.95066562,
+                        0
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "list",
+            "attributes": {
+                "names": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "node",
+                        "parents",
+                        "children",
+                        "prob"
+                    ]
+                },
+                "class": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "bn.fit.dnode"
+                    ]
+                }
+            },
+            "value": [
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "blh"
+                    ]
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "Month"
+                    ]
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "t2m"
+                    ]
+                },
+                {
+                    "type": "double",
+                    "attributes": {
+                        "dim": {
+                            "type": "integer",
+                            "attributes": {},
+                            "value": [
+                                3,
+                                12
+                            ]
+                        },
+                        "class": {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "table"
+                            ]
+                        },
+                        "dimnames": {
+                            "type": "list",
+                            "attributes": {
+                                "names": {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "blh",
+                                        "Month"
+                                    ]
+                                }
+                            },
+                            "value": [
+                                {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "[-1853.67,466.93]",
+                                        "(466.93,914.115]",
+                                        "(914.115,3372.13]"
+                                    ]
+                                },
+                                {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "01",
+                                        "02",
+                                        "03",
+                                        "04",
+                                        "05",
+                                        "06",
+                                        "07",
+                                        "08",
+                                        "09",
+                                        "10",
+                                        "11",
+                                        "12"
+                                    ]
+                                }
+                            ]
+                        }
+                    },
+                    "value": [
+                        0.38308061,
+                        0.37789306,
+                        0.23902634,
+                        0.32661996,
+                        0.34763573,
+                        0.32574431,
+                        0.29021695,
+                        0.35161686,
+                        0.35816619,
+                        0.2823866,
+                        0.29382918,
+                        0.42378423,
+                        0.27005037,
+                        0.27663696,
+                        0.45331267,
+                        0.26658477,
+                        0.28255528,
+                        0.45085995,
+                        0.28719173,
+                        0.31185362,
+                        0.40095465,
+                        0.30590962,
+                        0.3205871,
+                        0.37350328,
+                        0.35580524,
+                        0.36204744,
+                        0.28214732,
+                        0.36033117,
+                        0.38444924,
+                        0.25521958,
+                        0.46269262,
+                        0.36374696,
+                        0.17356042,
+                        0.44797801,
+                        0.37141735,
+                        0.18060463
+                    ]
+                }
+            ]
+        }
+    ]
+}

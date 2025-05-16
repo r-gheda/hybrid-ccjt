@@ -1,0 +1,1477 @@
+{
+    "type": "list",
+    "attributes": {
+        "names": {
+            "type": "character",
+            "attributes": {},
+            "value": [
+                "Treatment",
+                "BunchN",
+                "WoodW",
+                "Anthoc",
+                "Potass",
+                "SPAD08",
+                "NDVI08",
+                "Polyph",
+                "GrapeW"
+            ]
+        },
+        "class": {
+            "type": "character",
+            "attributes": {},
+            "value": [
+                "bn.fit",
+                "bn.fit.dnet"
+            ]
+        }
+    },
+    "value": [
+        {
+            "type": "list",
+            "attributes": {
+                "names": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "node",
+                        "parents",
+                        "children",
+                        "prob"
+                    ]
+                },
+                "class": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "bn.fit.dnode"
+                    ]
+                }
+            },
+            "value": [
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "Treatment"
+                    ]
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": []
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "BunchN",
+                        "GrapeW"
+                    ]
+                },
+                {
+                    "type": "double",
+                    "attributes": {
+                        "dim": {
+                            "type": "integer",
+                            "attributes": {},
+                            "value": [
+                                16
+                            ]
+                        },
+                        "class": {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "table"
+                            ]
+                        },
+                        "dimnames": {
+                            "type": "list",
+                            "attributes": {},
+                            "value": [
+                                {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "T1a",
+                                        "T1b",
+                                        "T2a",
+                                        "T2b",
+                                        "T3a",
+                                        "T3b",
+                                        "T4a",
+                                        "T4b",
+                                        "T5a",
+                                        "T5b",
+                                        "T6a",
+                                        "T6b",
+                                        "T7a",
+                                        "T7b",
+                                        "T8a",
+                                        "T8b"
+                                    ]
+                                }
+                            ]
+                        }
+                    },
+                    "value": [
+                        0.06109333,
+                        0.06808,
+                        0.05684,
+                        0.0652,
+                        0.05810667,
+                        0.06564,
+                        0.06084,
+                        0.06634667,
+                        0.05769333,
+                        0.06588,
+                        0.05990667,
+                        0.0666,
+                        0.06013333,
+                        0.06405333,
+                        0.05925333,
+                        0.06433333
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "list",
+            "attributes": {
+                "names": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "node",
+                        "parents",
+                        "children",
+                        "prob"
+                    ]
+                },
+                "class": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "bn.fit.dnode"
+                    ]
+                }
+            },
+            "value": [
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "BunchN"
+                    ]
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "Treatment"
+                    ]
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "Potass",
+                        "GrapeW"
+                    ]
+                },
+                {
+                    "type": "double",
+                    "attributes": {
+                        "dim": {
+                            "type": "integer",
+                            "attributes": {},
+                            "value": [
+                                3,
+                                16
+                            ]
+                        },
+                        "class": {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "table"
+                            ]
+                        },
+                        "dimnames": {
+                            "type": "list",
+                            "attributes": {
+                                "names": {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "BunchN",
+                                        "Treatment"
+                                    ]
+                                }
+                            },
+                            "value": [
+                                {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "[-1.7354,-0.19067]",
+                                        "(-0.19067,0.165441]",
+                                        "(0.165441,2.00058]"
+                                    ]
+                                },
+                                {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "T1a",
+                                        "T1b",
+                                        "T2a",
+                                        "T2b",
+                                        "T3a",
+                                        "T3b",
+                                        "T4a",
+                                        "T4b",
+                                        "T5a",
+                                        "T5b",
+                                        "T6a",
+                                        "T6b",
+                                        "T7a",
+                                        "T7b",
+                                        "T8a",
+                                        "T8b"
+                                    ]
+                                }
+                            ]
+                        }
+                    },
+                    "value": [
+                        0.27062418,
+                        0.41924924,
+                        0.31012658,
+                        0.24637681,
+                        0.38954172,
+                        0.36408147,
+                        0.54187192,
+                        0.32090077,
+                        0.1372273,
+                        0.58793456,
+                        0.27300613,
+                        0.1390593,
+                        0.30220285,
+                        0.35497935,
+                        0.34281781,
+                        0.18809669,
+                        0.42514727,
+                        0.38675604,
+                        0.65395573,
+                        0.25356125,
+                        0.09248302,
+                        0.56772508,
+                        0.30466238,
+                        0.12761254,
+                        0.10076265,
+                        0.2673908,
+                        0.63184654,
+                        0.12284963,
+                        0.23659178,
+                        0.64055859,
+                        0.39305586,
+                        0.36501224,
+                        0.24193189,
+                        0.38038038,
+                        0.34354354,
+                        0.27607608,
+                        0.08314856,
+                        0.32394678,
+                        0.59290466,
+                        0.12697752,
+                        0.27622814,
+                        0.59679434,
+                        0.35216022,
+                        0.4169667,
+                        0.23087309,
+                        0.4157513,
+                        0.36290155,
+                        0.22134715
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "list",
+            "attributes": {
+                "names": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "node",
+                        "parents",
+                        "children",
+                        "prob"
+                    ]
+                },
+                "class": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "bn.fit.dnode"
+                    ]
+                }
+            },
+            "value": [
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "WoodW"
+                    ]
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "GrapeW"
+                    ]
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "Anthoc",
+                        "SPAD08",
+                        "NDVI08"
+                    ]
+                },
+                {
+                    "type": "double",
+                    "attributes": {
+                        "dim": {
+                            "type": "integer",
+                            "attributes": {},
+                            "value": [
+                                3,
+                                3
+                            ]
+                        },
+                        "class": {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "table"
+                            ]
+                        },
+                        "dimnames": {
+                            "type": "list",
+                            "attributes": {
+                                "names": {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "WoodW",
+                                        "GrapeW"
+                                    ]
+                                }
+                            },
+                            "value": [
+                                {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "[-2.36937,-0.220213]",
+                                        "(-0.220213,0.187833]",
+                                        "(0.187833,1.89408]"
+                                    ]
+                                },
+                                {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "[-2.44495,-0.275811]",
+                                        "(-0.275811,0.247117]",
+                                        "(0.247117,2.63516]"
+                                    ]
+                                }
+                            ]
+                        }
+                    },
+                    "value": [
+                        0.61908,
+                        0.29152,
+                        0.0894,
+                        0.29028,
+                        0.41704,
+                        0.29268,
+                        0.09064,
+                        0.29144,
+                        0.61792
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "list",
+            "attributes": {
+                "names": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "node",
+                        "parents",
+                        "children",
+                        "prob"
+                    ]
+                },
+                "class": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "bn.fit.dnode"
+                    ]
+                }
+            },
+            "value": [
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "Anthoc"
+                    ]
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "WoodW",
+                        "GrapeW"
+                    ]
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "Potass",
+                        "NDVI08",
+                        "Polyph"
+                    ]
+                },
+                {
+                    "type": "double",
+                    "attributes": {
+                        "dim": {
+                            "type": "integer",
+                            "attributes": {},
+                            "value": [
+                                3,
+                                3,
+                                3
+                            ]
+                        },
+                        "class": {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "table"
+                            ]
+                        },
+                        "dimnames": {
+                            "type": "list",
+                            "attributes": {
+                                "names": {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "Anthoc",
+                                        "WoodW",
+                                        "GrapeW"
+                                    ]
+                                }
+                            },
+                            "value": [
+                                {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "[-1.66949,-0.150487]",
+                                        "(-0.150487,0.185255]",
+                                        "(0.185255,1.9073]"
+                                    ]
+                                },
+                                {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "[-2.36937,-0.220213]",
+                                        "(-0.220213,0.187833]",
+                                        "(0.187833,1.89408]"
+                                    ]
+                                },
+                                {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "[-2.44495,-0.275811]",
+                                        "(-0.275811,0.247117]",
+                                        "(0.247117,2.63516]"
+                                    ]
+                                }
+                            ]
+                        }
+                    },
+                    "value": [
+                        0.07139627,
+                        0.2621309,
+                        0.66647283,
+                        0.17316136,
+                        0.37774424,
+                        0.4490944,
+                        0.31006711,
+                        0.40760626,
+                        0.28232662,
+                        0.18216894,
+                        0.37191677,
+                        0.44591429,
+                        0.28937272,
+                        0.40485325,
+                        0.30577403,
+                        0.44512778,
+                        0.37255706,
+                        0.18231516,
+                        0.30141218,
+                        0.42321271,
+                        0.27537511,
+                        0.45113917,
+                        0.37235795,
+                        0.17650288,
+                        0.67154324,
+                        0.2564086,
+                        0.07204816
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "list",
+            "attributes": {
+                "names": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "node",
+                        "parents",
+                        "children",
+                        "prob"
+                    ]
+                },
+                "class": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "bn.fit.dnode"
+                    ]
+                }
+            },
+            "value": [
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "Potass"
+                    ]
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "BunchN",
+                        "Anthoc",
+                        "SPAD08"
+                    ]
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": []
+                },
+                {
+                    "type": "double",
+                    "attributes": {
+                        "dim": {
+                            "type": "integer",
+                            "attributes": {},
+                            "value": [
+                                3,
+                                3,
+                                3,
+                                3
+                            ]
+                        },
+                        "class": {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "table"
+                            ]
+                        },
+                        "dimnames": {
+                            "type": "list",
+                            "attributes": {
+                                "names": {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "Potass",
+                                        "BunchN",
+                                        "Anthoc",
+                                        "SPAD08"
+                                    ]
+                                }
+                            },
+                            "value": [
+                                {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "[-0.695074,-0.0705795]",
+                                        "(-0.0705795,0.0613311]",
+                                        "(0.0613311,0.642713]"
+                                    ]
+                                },
+                                {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "[-1.7354,-0.19067]",
+                                        "(-0.19067,0.165441]",
+                                        "(0.165441,2.00058]"
+                                    ]
+                                },
+                                {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "[-1.66949,-0.150487]",
+                                        "(-0.150487,0.185255]",
+                                        "(0.185255,1.9073]"
+                                    ]
+                                },
+                                {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "[-0.568932,-0.0558434]",
+                                        "(-0.0558434,0.0604526]",
+                                        "(0.0604526,0.557149]"
+                                    ]
+                                }
+                            ]
+                        }
+                    },
+                    "value": [
+                        0.37805984,
+                        0.35086129,
+                        0.27107888,
+                        0.43703199,
+                        0.32402995,
+                        0.23893805,
+                        0.50949721,
+                        0.31005587,
+                        0.18044693,
+                        0.33157895,
+                        0.35754386,
+                        0.31087719,
+                        0.4154717,
+                        0.32754717,
+                        0.25698113,
+                        0.4945674,
+                        0.31509054,
+                        0.19034205,
+                        0.29407927,
+                        0.33077801,
+                        0.37514272,
+                        0.37765559,
+                        0.32716821,
+                        0.29517621,
+                        0.44506148,
+                        0.32169774,
+                        0.23324078,
+                        0.30011074,
+                        0.35825028,
+                        0.34163898,
+                        0.36056559,
+                        0.35860173,
+                        0.28083268,
+                        0.44977169,
+                        0.32248858,
+                        0.22773973,
+                        0.26528497,
+                        0.33229706,
+                        0.40241796,
+                        0.32052858,
+                        0.32728949,
+                        0.35218193,
+                        0.40522211,
+                        0.34350627,
+                        0.25127162,
+                        0.22279793,
+                        0.33103051,
+                        0.44617156,
+                        0.28051471,
+                        0.33676471,
+                        0.38272059,
+                        0.3650108,
+                        0.337473,
+                        0.2975162,
+                        0.24071948,
+                        0.33601225,
+                        0.42326827,
+                        0.27281649,
+                        0.35451423,
+                        0.37266928,
+                        0.37666174,
+                        0.32742491,
+                        0.29591334,
+                        0.20696806,
+                        0.31978432,
+                        0.47324762,
+                        0.25972173,
+                        0.33428469,
+                        0.40599358,
+                        0.31705512,
+                        0.34258232,
+                        0.34036256,
+                        0.17530577,
+                        0.30168899,
+                        0.52300524,
+                        0.21607022,
+                        0.34166104,
+                        0.44226874,
+                        0.2919311,
+                        0.33272892,
+                        0.37533998
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "list",
+            "attributes": {
+                "names": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "node",
+                        "parents",
+                        "children",
+                        "prob"
+                    ]
+                },
+                "class": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "bn.fit.dnode"
+                    ]
+                }
+            },
+            "value": [
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "SPAD08"
+                    ]
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "WoodW",
+                        "GrapeW"
+                    ]
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "Potass",
+                        "NDVI08"
+                    ]
+                },
+                {
+                    "type": "double",
+                    "attributes": {
+                        "dim": {
+                            "type": "integer",
+                            "attributes": {},
+                            "value": [
+                                3,
+                                3,
+                                3
+                            ]
+                        },
+                        "class": {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "table"
+                            ]
+                        },
+                        "dimnames": {
+                            "type": "list",
+                            "attributes": {
+                                "names": {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "SPAD08",
+                                        "WoodW",
+                                        "GrapeW"
+                                    ]
+                                }
+                            },
+                            "value": [
+                                {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "[-0.568932,-0.0558434]",
+                                        "(-0.0558434,0.0604526]",
+                                        "(0.0604526,0.557149]"
+                                    ]
+                                },
+                                {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "[-2.36937,-0.220213]",
+                                        "(-0.220213,0.187833]",
+                                        "(0.187833,1.89408]"
+                                    ]
+                                },
+                                {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "[-2.44495,-0.275811]",
+                                        "(-0.275811,0.247117]",
+                                        "(0.247117,2.63516]"
+                                    ]
+                                }
+                            ]
+                        }
+                    },
+                    "value": [
+                        0.72384829,
+                        0.23370162,
+                        0.04245009,
+                        0.30447311,
+                        0.45993414,
+                        0.23559276,
+                        0.08456376,
+                        0.350783,
+                        0.56465324,
+                        0.61719719,
+                        0.31872675,
+                        0.06407606,
+                        0.26683292,
+                        0.46364857,
+                        0.26951851,
+                        0.06573732,
+                        0.3198032,
+                        0.61445948,
+                        0.56443071,
+                        0.35525154,
+                        0.08031774,
+                        0.23208894,
+                        0.46431512,
+                        0.30359594,
+                        0.04382444,
+                        0.23122734,
+                        0.72494821
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "list",
+            "attributes": {
+                "names": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "node",
+                        "parents",
+                        "children",
+                        "prob"
+                    ]
+                },
+                "class": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "bn.fit.dnode"
+                    ]
+                }
+            },
+            "value": [
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "NDVI08"
+                    ]
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "WoodW",
+                        "Anthoc",
+                        "SPAD08"
+                    ]
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": []
+                },
+                {
+                    "type": "double",
+                    "attributes": {
+                        "dim": {
+                            "type": "integer",
+                            "attributes": {},
+                            "value": [
+                                3,
+                                3,
+                                3,
+                                3
+                            ]
+                        },
+                        "class": {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "table"
+                            ]
+                        },
+                        "dimnames": {
+                            "type": "list",
+                            "attributes": {
+                                "names": {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "NDVI08",
+                                        "WoodW",
+                                        "Anthoc",
+                                        "SPAD08"
+                                    ]
+                                }
+                            },
+                            "value": [
+                                {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "[-0.641917,-0.0626328]",
+                                        "(-0.0626328,0.055328]",
+                                        "(0.055328,0.558728]"
+                                    ]
+                                },
+                                {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "[-2.36937,-0.220213]",
+                                        "(-0.220213,0.187833]",
+                                        "(0.187833,1.89408]"
+                                    ]
+                                },
+                                {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "[-1.66949,-0.150487]",
+                                        "(-0.150487,0.185255]",
+                                        "(0.185255,1.9073]"
+                                    ]
+                                },
+                                {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "[-0.568932,-0.0558434]",
+                                        "(-0.0558434,0.0604526]",
+                                        "(0.0604526,0.557149]"
+                                    ]
+                                }
+                            ]
+                        }
+                    },
+                    "value": [
+                        0.52555137,
+                        0.34050565,
+                        0.13394298,
+                        0.33063646,
+                        0.41909385,
+                        0.25026969,
+                        0.21571649,
+                        0.40215716,
+                        0.38212635,
+                        0.58911896,
+                        0.30816078,
+                        0.10272026,
+                        0.42233385,
+                        0.38639876,
+                        0.19126739,
+                        0.26963907,
+                        0.38853503,
+                        0.3418259,
+                        0.71757075,
+                        0.2283805,
+                        0.05404874,
+                        0.48355556,
+                        0.37866667,
+                        0.13777778,
+                        0.3876652,
+                        0.37444934,
+                        0.23788546,
+                        0.35085945,
+                        0.40343782,
+                        0.24570273,
+                        0.22799423,
+                        0.3979798,
+                        0.37402597,
+                        0.12522046,
+                        0.34303351,
+                        0.53174603,
+                        0.41042205,
+                        0.38975022,
+                        0.19982773,
+                        0.30044543,
+                        0.40467706,
+                        0.29487751,
+                        0.19510061,
+                        0.39545057,
+                        0.40944882,
+                        0.51898364,
+                        0.34579439,
+                        0.13522196,
+                        0.36247925,
+                        0.39540675,
+                        0.242114,
+                        0.23511905,
+                        0.41369048,
+                        0.35119048,
+                        0.26335878,
+                        0.38549618,
+                        0.35114504,
+                        0.14063195,
+                        0.38139742,
+                        0.47797063,
+                        0.0574321,
+                        0.23274603,
+                        0.70982186,
+                        0.23554604,
+                        0.45610278,
+                        0.30835118,
+                        0.18589498,
+                        0.40436949,
+                        0.40973553,
+                        0.10287131,
+                        0.30386284,
+                        0.59326585,
+                        0.3826087,
+                        0.39130435,
+                        0.22608696,
+                        0.26287839,
+                        0.409453,
+                        0.32766861,
+                        0.13673359,
+                        0.37004883,
+                        0.49321758
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "list",
+            "attributes": {
+                "names": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "node",
+                        "parents",
+                        "children",
+                        "prob"
+                    ]
+                },
+                "class": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "bn.fit.dnode"
+                    ]
+                }
+            },
+            "value": [
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "Polyph"
+                    ]
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "Anthoc"
+                    ]
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": []
+                },
+                {
+                    "type": "double",
+                    "attributes": {
+                        "dim": {
+                            "type": "integer",
+                            "attributes": {},
+                            "value": [
+                                3,
+                                3
+                            ]
+                        },
+                        "class": {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "table"
+                            ]
+                        },
+                        "dimnames": {
+                            "type": "list",
+                            "attributes": {
+                                "names": {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "Polyph",
+                                        "Anthoc"
+                                    ]
+                                }
+                            },
+                            "value": [
+                                {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "[-1.20316,-0.105418]",
+                                        "(-0.105418,0.126068]",
+                                        "(0.126068,1.13991]"
+                                    ]
+                                },
+                                {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "[-1.66949,-0.150487]",
+                                        "(-0.150487,0.185255]",
+                                        "(0.185255,1.9073]"
+                                    ]
+                                }
+                            ]
+                        }
+                    },
+                    "value": [
+                        0.71756,
+                        0.24992,
+                        0.03252,
+                        0.2498,
+                        0.498,
+                        0.2522,
+                        0.03264,
+                        0.25208,
+                        0.71528
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "list",
+            "attributes": {
+                "names": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "node",
+                        "parents",
+                        "children",
+                        "prob"
+                    ]
+                },
+                "class": {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "bn.fit.dnode"
+                    ]
+                }
+            },
+            "value": [
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "GrapeW"
+                    ]
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "Treatment",
+                        "BunchN"
+                    ]
+                },
+                {
+                    "type": "character",
+                    "attributes": {},
+                    "value": [
+                        "WoodW",
+                        "Anthoc",
+                        "SPAD08"
+                    ]
+                },
+                {
+                    "type": "double",
+                    "attributes": {
+                        "dim": {
+                            "type": "integer",
+                            "attributes": {},
+                            "value": [
+                                3,
+                                16,
+                                3
+                            ]
+                        },
+                        "class": {
+                            "type": "character",
+                            "attributes": {},
+                            "value": [
+                                "table"
+                            ]
+                        },
+                        "dimnames": {
+                            "type": "list",
+                            "attributes": {
+                                "names": {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "GrapeW",
+                                        "Treatment",
+                                        "BunchN"
+                                    ]
+                                }
+                            },
+                            "value": [
+                                {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "[-2.44495,-0.275811]",
+                                        "(-0.275811,0.247117]",
+                                        "(0.247117,2.63516]"
+                                    ]
+                                },
+                                {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "T1a",
+                                        "T1b",
+                                        "T2a",
+                                        "T2b",
+                                        "T3a",
+                                        "T3b",
+                                        "T4a",
+                                        "T4b",
+                                        "T5a",
+                                        "T5b",
+                                        "T6a",
+                                        "T6b",
+                                        "T7a",
+                                        "T7b",
+                                        "T8a",
+                                        "T8b"
+                                    ]
+                                },
+                                {
+                                    "type": "character",
+                                    "attributes": {},
+                                    "value": [
+                                        "[-1.7354,-0.19067]",
+                                        "(-0.19067,0.165441]",
+                                        "(0.165441,2.00058]"
+                                    ]
+                                }
+                            ]
+                        }
+                    },
+                    "value": [
+                        0.50967742,
+                        0.36532258,
+                        0.125,
+                        0.58505564,
+                        0.3227345,
+                        0.09220986,
+                        0.58571429,
+                        0.304329,
+                        0.10995671,
+                        0.65669565,
+                        0.28,
+                        0.06330435,
+                        0.63629461,
+                        0.29233106,
+                        0.07137434,
+                        0.62526998,
+                        0.30237581,
+                        0.07235421,
+                        0.66621984,
+                        0.25737265,
+                        0.07640751,
+                        0.71610619,
+                        0.23469027,
+                        0.04920354,
+                        0.64678899,
+                        0.26376147,
+                        0.08944954,
+                        0.60131796,
+                        0.32289951,
+                        0.07578254,
+                        0.56908267,
+                        0.32219706,
+                        0.10872027,
+                        0.63,
+                        0.30631579,
+                        0.06368421,
+                        0.62133333,
+                        0.30933333,
+                        0.06933333,
+                        0.66557377,
+                        0.28032787,
+                        0.05409836,
+                        0.6172524,
+                        0.29904153,
+                        0.08370607,
+                        0.66550349,
+                        0.26869392,
+                        0.06580259,
+                        0.2066632,
+                        0.41801145,
+                        0.37532535,
+                        0.29009553,
+                        0.42835596,
+                        0.28154852,
+                        0.23099415,
+                        0.41885965,
+                        0.3501462,
+                        0.25917603,
+                        0.46217228,
+                        0.27865169,
+                        0.26244344,
+                        0.43503555,
+                        0.30252101,
+                        0.37458194,
+                        0.40611562,
+                        0.21930244,
+                        0.28089888,
+                        0.40103717,
+                        0.31806396,
+                        0.35026385,
+                        0.4201847,
+                        0.22955145,
+                        0.27830596,
+                        0.41486603,
+                        0.306828,
+                        0.30624465,
+                        0.41659538,
+                        0.27715997,
+                        0.21707317,
+                        0.42987805,
+                        0.35304878,
+                        0.2972028,
+                        0.43764569,
+                        0.26515152,
+                        0.27652293,
+                        0.44284736,
+                        0.28062971,
+                        0.35267521,
+                        0.40919367,
+                        0.23813112,
+                        0.287102,
+                        0.40366972,
+                        0.30922828,
+                        0.34437464,
+                        0.41462022,
+                        0.24100514,
+                        0.06333568,
+                        0.25263899,
+                        0.68402533,
+                        0.08983324,
+                        0.33512641,
+                        0.57504034,
+                        0.06495726,
+                        0.25470085,
+                        0.68034188,
+                        0.07941176,
+                        0.31764706,
+                        0.60294118,
+                        0.0729585,
+                        0.31124498,
+                        0.61579652,
+                        0.12605042,
+                        0.3697479,
+                        0.50420168,
+                        0.09004739,
+                        0.31042654,
+                        0.59952607,
+                        0.11181102,
+                        0.38740157,
+                        0.5007874,
+                        0.04754938,
+                        0.21616679,
+                        0.73628383,
+                        0.06161137,
+                        0.24075829,
+                        0.69763033,
+                        0.07083717,
+                        0.27690892,
+                        0.65225391,
+                        0.06526468,
+                        0.25888325,
+                        0.67585207,
+                        0.0762902,
+                        0.28795812,
+                        0.63575168,
+                        0.08789676,
+                        0.29543076,
+                        0.61667248,
+                        0.05750487,
+                        0.2797271,
+                        0.66276803,
+                        0.1170412,
+                        0.39044944,
+                        0.49250936
+                    ]
+                }
+            ]
+        }
+    ]
+}
